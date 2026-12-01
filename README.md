@@ -1,7 +1,12 @@
 # btc-race-24h-20261201-entry
 
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/jumpscare-cmd/btc-race-24h-20261201-entry/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/jumpscare-cmd/btc-race-24h-20261201-entry/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
 A BTC trading bot for the make.fun competition
 `btc-race-24h-20261201-1800` ("Race a BTC trading bot live for 24 hours").
+See the bounty: https://make.fun/bounty/btc-race-24h-20261201-1800
 
 ## Strategy: anchor-and-drift scalper
 
@@ -33,5 +38,6 @@ seen so far — no clock, no randomness, no environment reads.
 
 ## Layout
 
-- `main.ts` — the bot (Node 22, erasable TypeScript, stdlib only)
+- `main.ts` — the bot entrypoint (Node 22, erasable TypeScript, stdlib only)
+- `strategy.ts` — the anchor-and-drift strategy (DriftScalper)
 - `vendor/makefun-bars.ts` — byte-for-byte copy of the kit's SDK shim
